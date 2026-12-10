@@ -5,7 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Michael Ayoh — actor and voice actor portfolio.">
 <title>Michael Ayoh | Official Acting Portfolio</title>
-<style>
+<style> .feedback-form {
+  max-width: 650px;
+  margin-top: 30px;
+}
+
+.feedback-form label {
+  display: block;
+  color: var(--gold);
+  margin: 18px 0 6px;
+  font: 13px Arial, sans-serif;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  width: 100%;
+  padding: 13px;
+  background: #141414;
+  border: 1px solid #574729;
+  color: var(--white);
+  font: 15px Arial, sans-serif;
+}
+
+.feedback-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.feedback-form button {
+  background: transparent;
+  cursor: pointer;
+}
 :root{--bg:#090909;--panel:#141414;--gold:#d6b36a;--muted:#bdb8ae;--white:#f7f4ed}
 *{box-sizing:border-box} html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--white);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
@@ -38,8 +68,12 @@ footer{padding:30px 9%;text-align:center;color:#958d7e;border-top:1px solid #302
 <body>
 <header>
   <div class="brand">MICHAEL AYOH</div>
-  <nav>
-    <a href="#about">About</a><a href="#acting">Acting</a><a href="#voice">Voice</a><a href="#resume">Résumé</a><a href="#contact">Contact</a>
+  <a href="#about">About</a>
+<a href="#acting">Acting</a>
+<a href="#voice">Voice</a>
+<a href="#resume">Résumé</a>
+<a href="#contact">Contact</a>
+<a href="#feedback">Feedback</a>
   </nav>
 </header>
 <main>
@@ -100,7 +134,42 @@ footer{padding:30px 9%;text-align:center;color:#958d7e;border-top:1px solid #302
   </div>
   <p class="muted">No professional credits or formal acting training are currently listed. Acting and voice-over titles above are self-tape samples.</p>
 </div></section>
+<section id="feedback">
+  <div class="section-inner">
+    <div class="eyebrow">Get in Touch</div>
+    <h2>Private Feedback</h2>
 
+    <p class="lead">
+      Agencies, casting professionals and visitors are welcome
+      to leave a message or share professional feedback.
+      Messages are private and are not displayed publicly.
+    </p>
+
+    <form class="feedback-form"
+          action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST">
+
+      <label for="visitor-name">Your Name</label>
+      <input type="text" id="visitor-name" name="name"
+             placeholder="Enter your name" required>
+
+      <label for="agency">Agency or Organisation (Optional)</label>
+      <input type="text" id="agency" name="agency"
+             placeholder="Agency or company name">
+
+      <label for="visitor-email">Email Address (Optional)</label>
+      <input type="email" id="visitor-email" name="email"
+             placeholder="Your email address">
+
+      <label for="message">Your Message</label>
+      <textarea id="message" name="message"
+                placeholder="Write your message here..."
+                required></textarea>
+
+      <button class="btn" type="submit">Submit Message</button>
+    </form>
+  </div>
+  </section>
 <section id="contact"><div class="section-inner">
   <div class="eyebrow">Professional inquiries</div><h2>Contact</h2>
   <p class="lead">For acting, voice-over and audition inquiries, please contact Michael's parent or legal guardian. All professional communications and audition arrangements are managed with parental involvement.</p>
