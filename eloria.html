@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ELORIA | An Original Fantasy Franchise</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #090b1b;
+  color: #f5f0e8;
+  font-family: Georgia, serif;
+  line-height: 1.7;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(ellipse at 50% 35%, #40366b 0%, transparent 55%),
+    linear-gradient(145deg, #080b20, #17112d, #080b20);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "✦     ·      ✧       ·       ✦";
+  position: absolute;
+  top: 15%;
+  color: #d9c58b;
+  letter-spacing: 25px;
+  font-size: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 12vw, 110px);
+  letter-spacing: 12px;
+  color: #e8d6a4;
+  text-shadow: 0 0 30px #b99bff;
+}
+
+.hero h2 {
+  font-size: 17px;
+  letter-spacing: 5px;
+  font-weight: normal;
+  color: #c8c0e5;
+  margin-top: 10px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin-top: 25px;
+  color: #d7d2e5;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 28px;
+  border: 1px solid #d8c18a;
+  color: #e8d6a4;
+  text-decoration: none;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #d8c18a;
+  color: #090b1b;
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 32px;
+  color: #e8d6a4;
+  margin-bottom: 25px;
+  letter-spacing: 3px;
+}
+
+section p {
+  max-width: 750px;
+  margin: auto;
+  color: #d1ccdf;
+}
+
+.films {
+  background: #101127;
+}
+
+.film-list {
+  max-width: 750px;
+  margin: 35px auto 0;
+}
+
+.film {
+  padding: 22px;
+  margin: 14px 0;
+  border: 1px solid #51466c;
+  background: linear-gradient(120deg, #171832, #211b3a);
+  color: #e8d6a4;
+  font-size: 19px;
+  letter-spacing: 1px;
+}
+
+.creator {
+  background: linear-gradient(180deg, #090b1b, #17112d);
+}
+
+.notice {
+  font-size: 13px;
+  color: #aaa3bd;
+  margin-top: 30px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  background: #070814;
+  color: #aaa3bd;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <h1>ELORIA</h1>
+  <h2>AN ORIGINAL FANTASY FILM FRANCHISE</h2>
+
+  <p>
+    A world of imagination, adventure and extraordinary
+    storytelling. An original cinematic universe created
+    by Michael Ayoh.
+  </p>
+
+  <a href="#about" class="button">DISCOVER ELORIA</a>
+</header>
+
+<section id="about">
+  <h2>THE WORLD OF ELORIA</h2>
+
+  <p>
+    ELORIA is an original fantasy film franchise currently
+    in development. Through an interconnected cinematic
+    journey, it brings together imaginative storytelling,
+    compelling characters and a distinctive creative vision.
+  </p>
+</section>
+
+<section class="films">
+  <h2>THE FOUR-FILM COLLECTION</h2>
+
+  <p>Four connected films. One larger cinematic vision.</p>
+
+  <div class="film-list">
+    <div class="film">ELORIA</div>
+    <div class="film">ELORIA: THE FALL OF MAGIC</div>
+    <div class="film">ELORIA: THE RETURN OF DARKNESS</div>
+    <div class="film">ELORIA: THE FINAL STORY</div>
+  </div>
+</section>
+
+<section>
+  <h2>THE CREATIVE VISION</h2>
+
+  <p>
+    Fantasy. Adventure. Drama. Original musical elements.
+    A cinematic vision combining animation and live action.
+  </p>
+</section>
+
+<section class="creator">
+  <h2>THE CREATOR</h2>
+
+  <p>
+    Michael Ayoh is an aspiring actor, voice actor and
+    storyteller with a passion for developing original
+    characters, imaginative worlds and cinematic experiences.
+  </p>
+
+  <p class="notice">
+    PROJECT STATUS: CURRENTLY IN DEVELOPMENT
+  </p>
+
+  <a href="ELORIA_Project_Overview.pdf" class="button">
+    VIEW PROJECT OVERVIEW
+  </a>
+
+  <p class="notice">
+    ELORIA is an original creative project developed by
+    Michael Ayoh. Unauthorised reproduction or commercial
+    use of protected project materials is not permitted.
+  </p>
+</section>
+
+<footer>
+  © 2026 Michael Ayoh | ELORIA
+  <br>
+  All Rights Reserved.
+  <br><br>
+  <a href="index.html" style="color:#e8d6a4;">
+    Return to Michael's Portfolio
+  </a>
+</footer>
+
+</body>
+</html>
